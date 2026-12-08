@@ -1,0 +1,6 @@
+{
+  "name": "VYBORA",
+  "description": "AI Camera & Creative Studio — live GPU filters, video FX, photo/video editor, Gemini AI Studio, and Unity Ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

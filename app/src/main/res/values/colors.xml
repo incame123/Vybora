@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vybora_near_black">#FF08090F</color>
+    <color name="vybora_graphite">#FF171824</color>
+    <color name="vybora_violet">#FF8B5CF6</color>
+    <color name="vybora_deep_purple">#FF6D3CE8</color>
+    <color name="vybora_cyan">#FF06B6D4</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

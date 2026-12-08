@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">VYBORA</string>
+    <string name="app_tagline">Capture · Edit · Create</string>
+    <string name="hero_headline">Capture the Moment</string>
+    <string name="hero_subheadline">Real-time film filters, vintage cameras, lens effects, and precision photo editing.</string>
+    <string name="action_open_camera">Open Camera</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Filters</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_photo_edit">Photo Edit</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+    <string name="permission_camera_title">Camera Access</string>
+    <string name="permission_camera_desc">Needed for live camera preview, real-time filters, lens effects, and photo capture.</string>
+    <string name="permission_audio_title">Microphone Access</string>
+    <string name="permission_audio_desc">Optional. Requested only when recording videos with audio.</string>
+    <string name="permission_storage_note">VYBORA uses Android Photo Picker and Scoped MediaStore — no broad gallery permissions required.</string>
+    <string name="terms_title">Terms &amp; Conditions</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="ai_consent_title">Send Photo to Gemini AI?</string>
+    <string name="ai_consent_body">Only the photo you selected will be uploaded securely via Firebase AI Logic to generate your requested creative result. Location and EXIF metadata are stripped before upload.</string>
+    <string name="pro_under_construction_title">Pro Billing — Under Construction</string>
+    <string name="pro_under_construction_body">Google Play subscription checkout is currently under construction and will be enabled in a future release. No charges are processed. Meanwhile, you can unlock premium filters for 24 hours by watching an optional Unity Rewarded Ad.</string>
+</resources>
